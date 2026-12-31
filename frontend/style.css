@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body{font-family:"Segoe UI",sans-serif;color:#20252b}
+.fresh{--ink:#07563d;--accent:#e1fc86;--wash:#eef7ef}
+.daily{--ink:#4c2387;--accent:#ffc576;--wash:#f5f1ff}
+.wrap{width:min(1200px,94%);margin:auto}
+header{border-bottom:1px solid #eee;color:var(--ink)}
+button,select{cursor:pointer;font-weight:600}
+button:disabled{opacity:.52;cursor:default}
+.search{background:#f6f6f7;border-radius:12px;padding:13px}
+.bag,.hero button,nav button{border-radius:12px;padding:11px 18px;font-size:14px}
+.bag,nav button[aria-pressed=true],.hero,.step{background:var(--ink);color:white}
+.hero{border-radius:24px;margin-top:24px;padding:32px 4%;isolation:isolate}
+.hero button{background:var(--accent);color:#202320}
+.hero small{color:var(--accent)}
+small{font-weight:700;font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--ink)}
+h1{font-size:clamp(30px,4vw,52px);font-weight:700;letter-spacing:-.045em;line-height:1.2;margin:6px 0}
+.art{position:absolute;right:4%;top:6%;height:98%;width:35%;z-index:-1}
+.art:before{content:"";width:90%;aspect-ratio:1;position:absolute;background:var(--accent);border-radius:100%;top:7%;right:0}
+.art span{position:absolute;font-size:min(11vw,146px);filter:drop-shadow(2px 12px 7px #27180a33);transform:rotate(-15deg)}
+.art span:nth-child(2){left:53%;transform:rotate(18deg)}
+.art span:last-child{left:27%;top:23%}
+nav button{background:#f5f5f5;border-radius:30px}
+h2{font-size:23px;font-weight:700;letter-spacing:-.7px;margin-bottom:16px}
+article{border:1px solid #e6e6e6;border-radius:18px;padding:14px}
+.pic{background:radial-gradient(white,var(--wash));font-size:74px;text-align:center;border-radius:12px;margin-bottom:14px}
+article:nth-child(3n) .pic{background:#fff6e9}
+article:nth-child(3n+2) .pic{background:#fff1e9}
+.add,.step{border-radius:9px;font-size:14px;padding:7px 10px}
+.add{background:var(--wash);color:var(--ink);border:1px solid}
+aside{background:white;position:absolute;right:0;height:100%;width:min(430px,100%);padding:24px;overflow:auto}
+@media(max-width:760px){.search{order:4;width:100%}header .wrap{gap:10px;justify-content:space-between}header strong{font-size:18px!important}.hero{padding:22px}.art{display:none}article{padding:10px}.bag{padding:9px}.step{gap:4px;padding:6px}.pic{font-size:58px}}
